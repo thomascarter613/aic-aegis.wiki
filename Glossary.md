@@ -1,0 +1,1 @@
+Canonical definitions for Aegis terms
